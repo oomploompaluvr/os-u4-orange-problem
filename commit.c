@@ -127,3 +127,4 @@ int commit_create(const char *message, ObjectID *commit_id_out) {
 }
 // Phase 4: create
 // Phase 4: parent
+// Phase 4: serial
