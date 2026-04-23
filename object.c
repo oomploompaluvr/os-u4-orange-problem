@@ -259,3 +259,4 @@ int object_read(const ObjectID *id, ObjectType *type_out, void **data_out, size_
 }
 // Phase 1: object store
 // Phase 1: dedup
+// Phase 1: read
