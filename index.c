@@ -153,3 +153,4 @@ int index_add(Index *index, const char *path) {
 // Phase 3: load
 // Phase 3: save
 // Phase 3: sort
+// Phase 3: add
