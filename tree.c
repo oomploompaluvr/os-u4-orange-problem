@@ -301,4 +301,4 @@ int tree_from_index(ObjectID *id_out) {
     // Sort entries by path
     qsort(index.entries, index.count, sizeof(IndexEntry), compare_index_entries);
     return write_tree_level(index.entries, index.count, "", id_out);
-}
+}// Phase 2: tree
